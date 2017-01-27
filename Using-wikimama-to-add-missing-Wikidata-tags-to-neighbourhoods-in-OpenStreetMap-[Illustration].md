@@ -18,7 +18,7 @@ _Wikidata entity for Stuttgart_
 ### Set up the tool
 Clone the repository GitHub [mapbox/wikimama](https://github.com/mapbox/wikimama) to your local machine. Refer [README.md](https://github.com/mapbox/wikimama/blob/master/README.md) for the detailed instructions on cloning the repository
 
-_Note:Make sure you are using `Node` version >= 6
+_Note:Make sure you are using `Node` version >= 6_
 
 ### Prepare input file
 
