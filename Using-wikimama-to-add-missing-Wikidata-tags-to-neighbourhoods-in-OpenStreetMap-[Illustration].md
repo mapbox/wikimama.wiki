@@ -60,7 +60,7 @@ _city_ - Name of the city that has been queried for
 
 _distance_  - Distance between co-ordinates from Wikidata and OSM platforms in kilometre.  Lower the value of distance, higher probability of being the exact match. Usually the distance would be within 2 kilometre. In exceptional edge cases, due to error in Wikidata co-ordinate, the features with larger distance would still form an exact match. 
 
-_score_ - Score  is the value obtained after comparing the name string from both the platforms. Ideally if the string is exactly the same in both the OSM and Wikidata, the score would be 100. But there are cases where the Wikidata entry exist for a feature without any name fields in Wikidata but is the exact match. For this case, the `Score` would be `0` but might be an exact match based on the Wikipedia page linked with Wikidata entity.
+_score_ - Score  is the value obtained after comparing the name string from both the platforms. Ideally if the string is exactly the same in both the OSM and Wikidata, the score would be 100 and decreases with the minor variations.
 
 *osm_name* - Name of the feature in OpenStreetMap obtained from `name` tag in OpenStreetMap
 
