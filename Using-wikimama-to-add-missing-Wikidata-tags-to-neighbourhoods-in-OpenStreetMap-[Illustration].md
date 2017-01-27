@@ -15,7 +15,7 @@ Note down the `Wikidata` *id* from the properties in OpenStreetMap or search for
 _Wikidata entity for Stuttgart_
 
 
-### Setting up the tool:
+### Set up the tool
 Clone the repository GitHub [mapbox/wikimama](https://github.com/mapbox/wikimama) to your local machine. Refer [README.md](https://github.com/mapbox/wikimama/blob/master/README.md) for the detailed instructions on cloning the repository
 
 _Note:Make sure you are using `Node` version >= 6
@@ -42,7 +42,7 @@ Note: See an [example](https://github.com/mapbox/wikimama/blob/master/test/fixtu
 
 ![screen shot 2017-01-20 at 3 32 47 pm](https://cloud.githubusercontent.com/assets/17143802/22242429/5fe567bc-e249-11e6-81de-cb0a7e85b944.png)
 
-### Running the tool
+### Run the tool
 
 Run the command as in _README_, `node batch-match.js --file input.csv`
 
