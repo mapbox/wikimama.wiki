@@ -22,7 +22,7 @@ _Note:Make sure you are using `Node` version >= 6_
 
 ### Prepare input file
 
-Open a text editor and enter the following details city for which Wikidata information has to be linked for neighbourhoods in a format similar to `City, longitude, latitude, wikidata_id, radius, lookupdistance` and save the file as `input.csv`. Save the input file under the same directory where the repository was cloned. 
+Open a text editor and enter the following details city for which Wikidata information has to be linked for neighbourhoods in a format similar to `City, longitude, latitude, wikidata_id, radius, threshold distance` and save the file as `input.csv`. Save the input file under the same directory where the repository was cloned. 
 
 Description of the following fields from input file:
 
